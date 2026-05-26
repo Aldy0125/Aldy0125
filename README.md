@@ -1,58 +1,115 @@
-## Hello, I’m Aldy Putra Manurung
+# Hi, I'm Aldy Putra Manurung 👋
 
 ![Aldy Putra Manurung](https://i.imgur.com/M31tfyQ.png)
 
-Undergraduate Student in **Electrical Engineering** at **Institut Teknologi Del (IT Del)**  
-Interested in **Control Systems, Electronics, IoT, and Renewable Energy**  
-Actively developing skills through academic projects, laboratories, and campus organizations  
+I am an undergraduate student in **Electrical Engineering** at **Institut Teknologi Del (IT Del)**.  
+I am interested in **Embedded Systems, Internet of Things (IoT), Electronics, Control Systems, and Engineering-based Software Development**.
+
+Currently, I am developing my skills through academic projects, laboratory work, programming practice, and student engineering projects.
 
 ---
 
-### Currently Working On
-- Academic projects related to **Embedded Systems & IoT**
-- Database and programming projects (MySQL, Python, C)
-- Personal portfolio and GitHub projects
+## About Me
 
-### Currently Learning
+- Undergraduate student in **Electrical Engineering**
+- Interested in **Embedded Systems, IoT, Electronics, Control Systems, and Renewable Energy**
+- Learning how to combine **hardware, software, and engineering analysis**
+- Actively working on academic and personal projects
+- Open to collaboration in technology and engineering-related projects
+
+---
+
+## Currently Working On
+
+- Embedded system and IoT-based academic projects
+- Arduino and microcontroller-based circuits
+- Database and programming projects using **MySQL, Python, and C**
+- Personal portfolio and GitHub documentation
+- Engineering projects related to sensors, automation, and data monitoring
+
+---
+
+## Currently Learning
+
 - Control Systems
-- Embedded Programming (C, Arduino)
-- Database Management (MySQL)
+- Embedded Programming using **C and Arduino**
+- Electronics and circuit design
+- Database Management using **MySQL**
 - Python for engineering applications
-
-### Looking to Collaborate On
-- IoT-based projects
-- Embedded systems & electronics
-- Engineering-related open source projects
-
-### Looking for Help With
-- Advanced control system design
-- Optimization in embedded and IoT systems
-
-### Ask Me About
-- Basic electronics
-- Embedded systems
-- Database projects (MySQL)
-- Student engineering projects
-
-### Fun Fact
-- Electrical Engineering student at IT Del with a strong interest in technology and problem-solving ⚡
+- Basic web development for project documentation and dashboard systems
 
 ---
 
-### Skills
+## Looking to Collaborate On
+
+- IoT-based projects
+- Embedded systems and electronics
+- Sensor-based monitoring systems
+- Engineering-related open source projects
+- Student research or academic technology projects
+
+---
+
+## Looking for Help With
+
+- Advanced embedded system optimization
+- Control system design and simulation
+- IoT system integration
+- Clean project documentation
+- Improving engineering software and hardware design
+
+---
+
+## Ask Me About
+
+- Basic electronics
+- Arduino and microcontroller projects
+- Student engineering projects
+- Database projects using MySQL
+- Academic project documentation
+- GitHub portfolio development
+
+---
+
+## Tech Stack & Tools
+
 <p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /> 
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> 
-  <img src="https://img.shields.io/badge/PLSQL-F80000?style=for-the-badge&logo=oracle&logoColor=black" /> 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Electronics-2C3E50?style=for-the-badge&logo=semanticscholar&logoColor=white" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
 </p>
 
 ---
 
-### Connect With Me
+## Project Interests
+
+- Embedded Systems
+- Internet of Things
+- Sensor-based Automation
+- Control Systems
+- Electronics Design
+- Renewable Energy Technology
+- Engineering Data Processing
+
+---
+
+## Fun Fact
+
+I am an Electrical Engineering student who enjoys building technology-based solutions, especially projects that combine hardware, software, sensors, and real-world problem solving. ⚡
+
+---
+
+## Connect With Me
+
 <p align="left">
   <a href="https://www.instagram.com/alldymanurung25" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
