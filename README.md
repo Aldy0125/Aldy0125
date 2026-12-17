@@ -10,7 +10,7 @@
 <h1 align="center">Aldy Putra Manurung</h1>
 
 <h3 align="center">
-  Electrical Engineering | Embedded Systems | Backend AI Engineering
+  Electrical Engineering | Computer Networks | Backend AI Engineering | IoT
 </h3>
 
 <p align="center">
@@ -22,6 +22,8 @@
   ·
   <a href="https://www.linkedin.com/in/aldy-putra-manurung-1baa65367/">LinkedIn</a>
   ·
+  <a href="https://medium.com/@AldyPutraManurung">Medium</a>
+  ·
   <a href="mailto:alldymanurung25@gmail.com">Email</a>
 </p>
 
@@ -29,9 +31,9 @@
 
 ## About
 
-Electrical Engineering student at Institut Teknologi Del with interests in Embedded Systems, Internet of Things (IoT), Electronics, and Backend AI Engineering.
+I am Aldy Putra Manurung, an Electrical Engineering student at Institut Teknologi Del specializing in Computer Networks, with interests in network automation, backend AI engineering, Internet of Things (IoT), and embedded systems.
 
-Interested in building practical technology solutions through hardware development, microcontroller programming, backend systems, and AI integration.
+I explore how computer networks, infrastructure automation, backend systems, and connected devices work together to solve practical engineering problems.
 
 Previously completed a Backend AI Engineering internship at FlyRank AI, gaining experience in backend development, API engineering, database systems, and AI-powered applications.
 
@@ -42,8 +44,9 @@ I enjoy understanding how systems work, designing practical solutions, and conne
 | Category | Details |
 |---|---|
 | Education | Electrical Engineering, Institut Teknologi Del |
-| Professional Experience | Backend AI Engineering Intern, FlyRank AI (completed) |
-| Primary Interests | Embedded Systems, IoT, Electronics, Backend AI |
+| Specialization | Computer Networks |
+| Professional Experience | Former Backend AI Engineering Intern, FlyRank AI |
+| Primary Interests | Computer Networks, Network Automation, Backend AI, IoT, Embedded Systems |
 | Programming | C, C++, Python, JavaScript, TypeScript, SQL |
 | Hardware | Arduino Uno, ESP32 |
 | Location | North Sumatra, Indonesia |
@@ -51,6 +54,10 @@ I enjoy understanding how systems work, designing practical solutions, and conne
 ---
 
 ## Technical Skills
+
+### Computer Networks & Infrastructure
+
+Routing and switching, network configuration, network automation, and infrastructure-as-code fundamentals. Current project work involves Ansible, FRRouting, and Containerlab; networking labs use Cisco Packet Tracer and MikroTik.
 
 ### Embedded Systems & Electronics
 
@@ -89,6 +96,22 @@ Microcontroller programming, sensor integration, actuator control, RFID, and ele
 ---
 
 ## Selected Projects
+
+### Networking & Infrastructure
+
+#### NetConfig Auditor
+
+An academic team project in active development, exploring network automation and configuration auditing through Infrastructure as Code (IaC) principles.
+
+- Automated network configuration workflows.
+- Desired-state configuration validation.
+- Configuration drift detection.
+- Backup integrity verification.
+- Audit reporting and network testing.
+
+**Technologies:** Python, Ansible, FRRouting, Containerlab, FastAPI, React.
+
+[View Repository](https://github.com/Aldy0125/netconfig-auditor)
 
 ### Embedded Systems & IoT
 
@@ -173,21 +196,6 @@ A REST API combining task management and AI-powered support-message classificati
 
 [View Repository](https://github.com/Aldy0125/flyrank-a2-sqlite)
 
-### Networking & Infrastructure
-
-#### NetConfig Auditor
-
-A network automation and configuration auditing platform based on Infrastructure as Code principles.
-
-- Automated network configuration workflows.
-- Desired-state configuration validation.
-- Configuration drift detection.
-- Backup integrity verification.
-- Audit reporting and network testing.
-
-**Technologies:** Python, Ansible, FRRouting, Containerlab, FastAPI, React.
-
-[View Repository](https://github.com/Aldy0125/netconfig-auditor)
 
 ---
 
@@ -250,7 +258,18 @@ The exhibition was held in collaboration with UBTECH and VOLTX.
 
 ---
 
+## Technical Publications
+
+I share engineering learning notes, career reflections, and technical writing on Medium.
+
+- [Aldy Putra Manurung on Medium](https://medium.com/@AldyPutraManurung) — articles on electrical engineering, computer networks, backend AI engineering, and IoT.
+
+---
+
 ## Areas of Interest
+
+- Computer Networks
+- Network Automation and Infrastructure as Code
 
 - Embedded Systems Development
 - Internet of Things
@@ -259,7 +278,6 @@ The exhibition was held in collaboration with UBTECH and VOLTX.
 - Sensor Integration and Data Acquisition
 - Backend Systems Engineering
 - AI-powered Applications
-- Network Automation
 
 ---
 
@@ -307,6 +325,7 @@ The exhibition was held in collaboration with UBTECH and VOLTX.
 - **LinkedIn:** [Aldy Putra Manurung](https://www.linkedin.com/in/aldy-putra-manurung-1baa65367/)
 - **Email:** [alldymanurung25@gmail.com](mailto:alldymanurung25@gmail.com)
 - **GitHub:** [Aldy0125](https://github.com/Aldy0125)
+- **Medium:** [Aldy Putra Manurung](https://medium.com/@AldyPutraManurung)
 
 ---
 
