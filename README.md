@@ -20,6 +20,8 @@
 <p align="center">
   <a href="https://github.com/Aldy0125">GitHub</a>
   ·
+  <a href="https://aldy0125.github.io/personal-portfolio-website/">Portfolio</a>
+  ·
   <a href="https://www.linkedin.com/in/aldy-putra-manurung-1baa65367/">LinkedIn</a>
   ·
   <a href="https://medium.com/@AldyPutraManurung">Medium</a>
@@ -322,6 +324,7 @@ I share engineering learning notes, career reflections, and technical writing on
 
 ## Contact
 
+- **Portfolio:** [Aldy Putra Manurung](https://aldy0125.github.io/personal-portfolio-website/)
 - **LinkedIn:** [Aldy Putra Manurung](https://www.linkedin.com/in/aldy-putra-manurung-1baa65367/)
 - **Email:** [alldymanurung25@gmail.com](mailto:alldymanurung25@gmail.com)
 - **GitHub:** [Aldy0125](https://github.com/Aldy0125)
