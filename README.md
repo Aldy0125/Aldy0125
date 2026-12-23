@@ -3,14 +3,14 @@
   <img
     src="assets/profile-cover.webp"
     width="100%"
-    alt="Aldy Putra Manurung - Profile Cover"
+    alt="Aldy Putra Manurung - Sampul profil"
   />
 </p>
 
 <h1 align="center">Aldy Putra Manurung</h1>
 
 <h3 align="center">
-  Electrical Engineering | Computer Networks | Backend AI Engineering | IoT
+  Teknik Elektro | Jaringan Komputer | Pengembangan Layanan AI | IoT
 </h3>
 
 <p align="center">
@@ -20,56 +20,38 @@
 <p align="center">
   <a href="https://github.com/Aldy0125">GitHub</a>
   ·
-  <a href="https://aldy0125.github.io/personal-portfolio-website/">Portfolio</a>
+  <a href="https://aldy0125.github.io/personal-portfolio-website/">Portofolio</a>
   ·
   <a href="https://www.linkedin.com/in/aldy-putra-manurung-1baa65367/">LinkedIn</a>
   ·
   <a href="https://medium.com/@AldyPutraManurung">Medium</a>
   ·
-  <a href="mailto:alldymanurung25@gmail.com">Email</a>
+  <a href="mailto:alldymanurung25@gmail.com">Surel</a>
 </p>
 
 ---
 
-## About
+## Tentang saya
 
-I am Aldy Putra Manurung, an Electrical Engineering student at Institut Teknologi Del specializing in Computer Networks, with interests in network automation, backend AI engineering, Internet of Things (IoT), and embedded systems.
+Saya Aldy Putra Manurung, mahasiswa S1 Teknik Elektro di Institut Teknologi Del, Sumatera Utara. Saya mengambil peminatan Jaringan Komputer. Saya tertarik mempelajari bagaimana data dari sensor sampai ke aplikasi dan bagaimana jaringan tetap berfungsi ketika salah satu jalurnya terputus.
 
-I explore how computer networks, infrastructure automation, backend systems, and connected devices work together to solve practical engineering problems.
+Saat magang di FlyRank AI sebagai **Backend AI Engineering Intern**, saya belajar membuat API, menghubungkannya dengan basis data, dan memeriksa hasil yang diberikan model AI.
 
-Previously completed a Backend AI Engineering internship at FlyRank AI, gaining experience in backend development, API engineering, database systems, and AI-powered applications.
+## Keahlian teknis
 
-I enjoy understanding how systems work, designing practical solutions, and connecting different technologies into functional applications.
+### Jaringan komputer dan infrastruktur
 
-## Profile
+Saya mempelajari cara router memilih jalur dan cara switch meneruskan data melalui praktikum Cisco Packet Tracer dan MikroTik. Untuk otomasi jaringan, saya menggunakan Ansible, FRRouting, dan Containerlab.
 
-| Category | Details |
-|---|---|
-| Education | Electrical Engineering, Institut Teknologi Del |
-| Specialization | Computer Networks |
-| Professional Experience | Former Backend AI Engineering Intern, FlyRank AI |
-| Primary Interests | Computer Networks, Network Automation, Backend AI, IoT, Embedded Systems |
-| Programming | C, C++, Python, JavaScript, TypeScript, SQL |
-| Hardware | Arduino Uno, ESP32 |
-| Location | North Sumatra, Indonesia |
-
----
-
-## Technical Skills
-
-### Computer Networks & Infrastructure
-
-Routing and switching, network configuration, network automation, and infrastructure-as-code fundamentals. Current project work involves Ansible, FRRouting, and Containerlab; networking labs use Cisco Packet Tracer and MikroTik.
-
-### Embedded Systems & Electronics
+### Sistem tertanam dan elektronika
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white)
 
-Microcontroller programming, sensor integration, actuator control, RFID, and electronic circuit prototyping.
+Saya menggunakan Arduino Uno dan ESP32 untuk membaca sensor, mengendalikan aktuator, dan membuat prototipe rangkaian elektronik, termasuk pembaca kartu RFID.
 
-### Programming Languages
+### Bahasa pemrograman
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -78,7 +60,7 @@ Microcontroller programming, sensor integration, actuator control, RFID, and ele
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Backend & AI Engineering
+### Pengembangan layanan dan AI
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -87,7 +69,7 @@ Microcontroller programming, sensor integration, actuator control, RFID, and ele
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-### Development & Infrastructure Tools
+### Perangkat pengembangan dan infrastruktur
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -97,210 +79,126 @@ Microcontroller programming, sensor integration, actuator control, RFID, and ele
 
 ---
 
-## Selected Projects
+## Proyek pilihan
 
-### Networking & Infrastructure
+### Jaringan dan infrastruktur
 
 #### NetConfig Auditor
 
-An academic team project in active development, exploring network automation and configuration auditing through Infrastructure as Code (IaC) principles.
+Proyek kelompok yang sedang kami kembangkan untuk mengaudit konfigurasi jaringan. Kami membandingkan konfigurasi aktual dengan rancangan, mendeteksi perubahan, memeriksa keutuhan cadangan, dan menyusun laporan pengujian dengan pendekatan Infrastructure as Code (IaC).
 
-- Automated network configuration workflows.
-- Desired-state configuration validation.
-- Configuration drift detection.
-- Backup integrity verification.
-- Audit reporting and network testing.
+**Teknologi** — Python, Ansible, FRRouting, Containerlab, FastAPI, React.
 
-**Technologies:** Python, Ansible, FRRouting, Containerlab, FastAPI, React.
+[Lihat repositori](https://github.com/Aldy0125/netconfig-auditor)
 
-[View Repository](https://github.com/Aldy0125/netconfig-auditor)
-
-### Embedded Systems & IoT
+### Sistem tertanam dan IoT
 
 #### ESP32 IoT Smart Monitoring & Control System
 
-An ESP32-based IoT system for environmental monitoring and remote device control through MQTT communication.
+ESP32 mengirim suhu dan kelembapan dari DHT22 melalui MQTT. Melalui jalur pesan yang sama, pengguna dapat mengendalikan LED, motor servo, dan NeoPixel dari jarak jauh.
 
-- Temperature and humidity monitoring using DHT22.
-- MQTT-based data publishing and subscription.
-- Remote control of LED, servo motor, and NeoPixel.
+**Teknologi** — ESP32, C++, DHT22, MQTT, FastLED, ESP32Servo.
 
-**Technologies:** ESP32, C++, DHT22, MQTT, FastLED, ESP32Servo.
-
-[View Repository](https://github.com/Aldy0125/IoT_Smart_Environment_Monitoring_-_Control_System)
+[Lihat repositori](https://github.com/Aldy0125/IoT_Smart_Environment_Monitoring_-_Control_System)
 
 #### ESP32 Smart Door Lock System
 
-A password-based access control prototype using a keypad interface and servo-controlled locking mechanism.
+Pengguna memasukkan kata sandi lewat papan tombol 4×4. LCD menunjukkan status kunci dan servo menyimulasikan gerakan membuka atau mengunci pintu.
 
-- Password input through a 4x4 keypad.
-- LCD interface for system status.
-- Servo-based locking and unlocking mechanism.
+**Teknologi** — ESP32, C++, Keypad, LCD I2C, Servo.
 
-**Technologies:** ESP32, C++, Keypad, LCD I2C, Servo.
-
-[View Repository](https://github.com/Aldy0125/esp32-door-lock-system)
+[Lihat repositori](https://github.com/Aldy0125/esp32-door-lock-system)
 
 #### RFID Smart Lock System
 
-An RFID-based access control prototype that validates card identification and controls an electronic locking mechanism.
+Arduino membaca identitas kartu melalui MFRC522 menggunakan SPI. Jika identitas cocok, motor servo bergerak dan LED menyala.
 
-- RFID UID detection and validation.
-- SPI communication with MFRC522.
-- Servo-based lock control and LED indication.
+**Teknologi** — Arduino Uno, C++, MFRC522, SPI, Servo.
 
-**Technologies:** Arduino Uno, C++, MFRC522, SPI, Servo.
+[Lihat repositori](https://github.com/Aldy0125/RFID-SmartLock-System)
 
-[View Repository](https://github.com/Aldy0125/RFID-SmartLock-System)
-
-### Backend & AI Engineering
+### Pengembangan layanan dan AI
 
 #### LLM Usage Metering & Billing Service
 
-A multi-tenant backend service designed for usage tracking, quota enforcement, billing workflows, and asynchronous reporting.
+Layanan ini mencatat pemakaian setiap pelanggan dalam transaksi basis data, membatasi kuota, dan menangani pembayaran uji melalui Stripe. Inngest memproses laporan di latar belakang. Pengujian menggunakan Pytest.
 
-- Usage metering and quota enforcement.
-- Transactional usage recording.
-- Stripe checkout and webhook integration.
-- Asynchronous reporting with Inngest.
-- Automated testing with Pytest.
+**Teknologi** — Python, FastAPI, PostgreSQL, SQLAlchemy, Stripe, Inngest, Pytest.
 
-**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Stripe, Inngest, Pytest.
-
-[View Repository](https://github.com/Aldy0125/flyrank-capstone-metering-billing)
+[Lihat repositori](https://github.com/Aldy0125/flyrank-capstone-metering-billing)
 
 #### AI Decision Flow
 
-A visual AI workflow application that allows users to create decision nodes, define conditional branches, and execute AI-driven workflows.
+Pengguna menyusun alur keputusan secara visual. Jawaban AI menentukan cabang `YES` atau `NO` yang diikuti. Riwayat dan alasan keputusan bisa diperiksa setelah alur berjalan.
 
-- Visual workflow editor.
-- YES/NO decision branching.
-- AI-powered workflow execution.
-- Execution history and decision logs.
+**Teknologi** — Next.js, React, TypeScript, React Flow, Inngest, Groq, SQLite.
 
-**Technologies:** Next.js, React, TypeScript, React Flow, Inngest, Groq, SQLite.
-
-[View Repository](https://github.com/Aldy0125/flyrank-mini-backend)
+[Lihat repositori](https://github.com/Aldy0125/flyrank-mini-backend)
 
 #### FastAPI Supabase Authentication
 
-A backend authentication service implementing user registration, login, JWT access tokens, and protected API endpoints.
+Layanan untuk pendaftaran, proses masuk, penerbitan token JWT, dan pembatasan akses ke rute API.
 
-**Technologies:** Python, FastAPI, Supabase Auth, JWT.
+**Teknologi** — Python, FastAPI, Supabase Auth, JWT.
 
-[View Repository](https://github.com/Aldy0125/fastapi-supabase-auth)
+[Lihat repositori](https://github.com/Aldy0125/fastapi-supabase-auth)
 
 #### Task API & AI Classification
 
-A REST API combining task management and AI-powered support-message classification with structured output validation.
+API ini mengelola tugas serta mengelompokkan pesan bantuan dengan AI. Aplikasi memeriksa struktur jawaban model sebelum mengembalikannya kepada pengguna.
 
-**Technologies:** Python, FastAPI, SQLite, Pydantic, OpenRouter.
+**Teknologi** — Python, FastAPI, SQLite, Pydantic, OpenRouter.
 
-[View Repository](https://github.com/Aldy0125/flyrank-a2-sqlite)
+[Lihat repositori](https://github.com/Aldy0125/flyrank-a2-sqlite)
 
 
 ---
 
-## Professional Experience
+## Pengalaman
 
 ### FlyRank AI
 
-**Backend AI Engineering Intern**
+Selama magang di bidang pengembangan layanan AI, saya mengerjakan autentikasi pengguna, integrasi basis data, pencatatan pemakaian dan tagihan, serta pemrosesan tugas di latar belakang.
 
-Completed an internship focused on backend development and AI engineering.
+### Himpunan Mahasiswa Teknik Elektro IT Del
 
-Areas of experience:
+Sebagai anggota Divisi Komunikasi dan Informasi, saya bekerja bersama tim untuk menyiapkan materi publikasi, mengelola konten digital, dan mendokumentasikan kegiatan mahasiswa.
 
-- Backend API development.
-- Authentication and database integration.
-- AI-powered application development.
-- Usage metering and billing systems.
-- Workflow automation and asynchronous processing.
+## Lokakarya dan pameran
 
-### Himpunan Mahasiswa Teknik Elektro (HME IT Del)
+- **Del Tech Olympiad, Institut Teknologi Del.** Sebagai asisten lokakarya robotika, saya membantu menyiapkan stan, mengoperasikan robot berbasis AI, serta menjelaskan cara kerja dan kegunaannya kepada pengunjung.
+- **Del Tech Olympiad, HME IT Del.** Saya mendemonstrasikan robot kolaboratif pada pameran yang diselenggarakan bersama UBTECH dan VOLTX.
+- **Del Tech, Institut Teknologi Del.** Saya mempresentasikan proyek akhir IoT dan mendemonstrasikan pencetakan 3D kepada siswa, guru, dan pengunjung umum.
 
-**Communication and Information Division Member**
+## Tulisan
 
-Contributed to organizational communication and digital media activities.
+- [Aldy Putra Manurung di Medium](https://medium.com/@AldyPutraManurung) — catatan belajar teknik elektro, jaringan komputer, pengembangan aplikasi AI, IoT, dan pengalaman karier.
 
-- Managed digital content and organizational publications.
-- Prepared communication materials and event documentation.
-- Supported digital communication and organizational branding.
-- Collaborated with team members in student activities.
+## Bidang yang saya minati
 
----
+- Jaringan komputer, otomasi jaringan, dan pengelolaan infrastruktur melalui kode
+- Sistem tertanam, IoT, robotika, dan otomasi
+- Perancangan rangkaian, integrasi sensor, dan pengumpulan data
+- Pengembangan layanan sisi server dan aplikasi berbasis AI
 
-## Technical Engagement
-
-### Robotics Workshop Assistant
-
-**Del Tech Olympiad | Institut Teknologi Del**
-
-- Assisted with collaborative robotics demonstrations.
-- Operated AI-enabled robots during the exhibition.
-- Explained robot functionality and applications to visitors.
-- Supported booth preparation and visitor engagement.
-
-### Robotics Exhibition Presenter
-
-**Del Tech Olympiad | HME IT Del**
-
-Presented collaborative robotic technologies to exhibition visitors through demonstrations and technical explanations.
-
-The exhibition was held in collaboration with UBTECH and VOLTX.
-
-### IoT Exhibition Presenter
-
-**Del Tech | Institut Teknologi Del**
-
-- Presented IoT capstone projects.
-- Demonstrated 3D printing technology.
-- Explained technical concepts and real-world applications to students, teachers, and visitors.
-- Communicated engineering concepts to non-technical audiences.
-
----
-
-## Technical Publications
-
-I share engineering learning notes, career reflections, and technical writing on Medium.
-
-- [Aldy Putra Manurung on Medium](https://medium.com/@AldyPutraManurung) — articles on electrical engineering, computer networks, backend AI engineering, and IoT.
-
----
-
-## Areas of Interest
-
-- Computer Networks
-- Network Automation and Infrastructure as Code
-
-- Embedded Systems Development
-- Internet of Things
-- Robotics and Automation
-- Electronics and Circuit Design
-- Sensor Integration and Data Acquisition
-- Backend Systems Engineering
-- AI-powered Applications
-
----
-
-## GitHub Statistics
+## Statistik GitHub
 
 <p align="center">
   <img
     height="170"
     src="https://github-readme-stats.vercel.app/api?username=Aldy0125&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
-    alt="Aldy GitHub Statistics"
+    alt="Statistik GitHub Aldy"
   />
   <img
     height="170"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aldy0125&layout=compact&theme=github_dark&hide_border=true"
-    alt="Most Used Languages"
+    alt="Bahasa yang paling sering digunakan"
   />
 </p>
 
 ---
 
-## Contribution Activity
+## Aktivitas kontribusi
 
 <p align="center">
   <picture>
@@ -313,7 +211,7 @@ I share engineering learning notes, career reflections, and technical writing on
       srcset="https://raw.githubusercontent.com/Aldy0125/Aldy0125/output/github-contribution-grid-snake.svg"
     />
     <img
-      alt="GitHub Contribution Snake Animation"
+      alt="Animasi kontribusi GitHub"
       src="https://raw.githubusercontent.com/Aldy0125/Aldy0125/output/github-contribution-grid-snake.svg"
       width="100%"
     />
@@ -322,16 +220,16 @@ I share engineering learning notes, career reflections, and technical writing on
 
 ---
 
-## Contact
+## Kontak
 
-- **Portfolio:** [Aldy Putra Manurung](https://aldy0125.github.io/personal-portfolio-website/)
+- **Portofolio:** [Aldy Putra Manurung](https://aldy0125.github.io/personal-portfolio-website/)
 - **LinkedIn:** [Aldy Putra Manurung](https://www.linkedin.com/in/aldy-putra-manurung-1baa65367/)
-- **Email:** [alldymanurung25@gmail.com](mailto:alldymanurung25@gmail.com)
+- **Surel:** [alldymanurung25@gmail.com](mailto:alldymanurung25@gmail.com)
 - **GitHub:** [Aldy0125](https://github.com/Aldy0125)
 - **Medium:** [Aldy Putra Manurung](https://medium.com/@AldyPutraManurung)
 
 ---
 
 <p align="center">
-  <sub>Engineering through experimentation, integration, and continuous learning.</sub>
+  <sub>Saya belajar dengan merakit, menguji, dan mencari tahu mengapa sesuatu bekerja.</sub>
 </p>
