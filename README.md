@@ -35,7 +35,7 @@
 
 Saya Aldy Putra Manurung, mahasiswa S1 Teknik Elektro di Institut Teknologi Del, Sumatera Utara. Saya mengambil peminatan Jaringan Komputer. Saya tertarik mempelajari bagaimana data dari sensor sampai ke aplikasi dan bagaimana jaringan tetap berfungsi ketika salah satu jalurnya terputus.
 
-Saat magang di FlyRank AI sebagai **Backend AI Engineering Intern**, saya belajar membuat API, menghubungkannya dengan basis data, dan memeriksa hasil yang diberikan model AI.
+Saat magang di FlyRank AI di bidang **pengembangan layanan aplikasi berbasis AI**, saya belajar membuat API, menghubungkannya dengan basis data, dan memeriksa hasil yang diberikan model AI.
 
 ## Keahlian teknis
 
@@ -93,7 +93,7 @@ Proyek kelompok yang sedang kami kembangkan untuk mengaudit konfigurasi jaringan
 
 ### Sistem tertanam dan IoT
 
-#### ESP32 IoT Smart Monitoring & Control System
+#### Pemantauan dan kendali perangkat IoT dengan ESP32
 
 ESP32 mengirim suhu dan kelembapan dari DHT22 melalui MQTT. Melalui jalur pesan yang sama, pengguna dapat mengendalikan LED, motor servo, dan NeoPixel dari jarak jauh.
 
@@ -101,7 +101,7 @@ ESP32 mengirim suhu dan kelembapan dari DHT22 melalui MQTT. Melalui jalur pesan 
 
 [Lihat repositori](https://github.com/Aldy0125/IoT_Smart_Environment_Monitoring_-_Control_System)
 
-#### ESP32 Smart Door Lock System
+#### Kunci pintu dengan kata sandi pada ESP32
 
 Pengguna memasukkan kata sandi lewat papan tombol 4×4. LCD menunjukkan status kunci dan servo menyimulasikan gerakan membuka atau mengunci pintu.
 
@@ -109,7 +109,7 @@ Pengguna memasukkan kata sandi lewat papan tombol 4×4. LCD menunjukkan status k
 
 [Lihat repositori](https://github.com/Aldy0125/esp32-door-lock-system)
 
-#### RFID Smart Lock System
+#### Simulasi kunci pintu dengan kartu RFID
 
 Arduino membaca identitas kartu melalui MFRC522 menggunakan SPI. Jika identitas cocok, motor servo bergerak dan LED menyala.
 
@@ -119,7 +119,7 @@ Arduino membaca identitas kartu melalui MFRC522 menggunakan SPI. Jika identitas 
 
 ### Pengembangan layanan dan AI
 
-#### LLM Usage Metering & Billing Service
+#### Pencatatan pemakaian dan tagihan layanan model bahasa
 
 Layanan ini mencatat pemakaian setiap pelanggan dalam transaksi basis data, membatasi kuota, dan menangani pembayaran uji melalui Stripe. Inngest memproses laporan di latar belakang. Pengujian menggunakan Pytest.
 
@@ -127,7 +127,7 @@ Layanan ini mencatat pemakaian setiap pelanggan dalam transaksi basis data, memb
 
 [Lihat repositori](https://github.com/Aldy0125/flyrank-capstone-metering-billing)
 
-#### AI Decision Flow
+#### Alur keputusan berbasis AI
 
 Pengguna menyusun alur keputusan secara visual. Jawaban AI menentukan cabang `YES` atau `NO` yang diikuti. Riwayat dan alasan keputusan bisa diperiksa setelah alur berjalan.
 
@@ -135,7 +135,7 @@ Pengguna menyusun alur keputusan secara visual. Jawaban AI menentukan cabang `YE
 
 [Lihat repositori](https://github.com/Aldy0125/flyrank-mini-backend)
 
-#### FastAPI Supabase Authentication
+#### Autentikasi pengguna dengan FastAPI dan Supabase
 
 Layanan untuk pendaftaran, proses masuk, penerbitan token JWT, dan pembatasan akses ke rute API.
 
@@ -143,7 +143,7 @@ Layanan untuk pendaftaran, proses masuk, penerbitan token JWT, dan pembatasan ak
 
 [Lihat repositori](https://github.com/Aldy0125/fastapi-supabase-auth)
 
-#### Task API & AI Classification
+#### API pengelolaan tugas dan klasifikasi pesan dengan AI
 
 API ini mengelola tugas serta mengelompokkan pesan bantuan dengan AI. Aplikasi memeriksa struktur jawaban model sebelum mengembalikannya kepada pengguna.
 
